@@ -12,8 +12,10 @@
 ***
 
 # Song component
-- Used useEffect hook for managing changes
--
+- Used the useEffect hook for managing changes
+- Display thumbnail,title ,artist
+- Play/Pause button
+- Save button
 
 
 
